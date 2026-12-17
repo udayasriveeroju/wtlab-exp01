@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lendi Institute – Department of CSE</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Lendi Institute of Engineering and Technology</h1>
+        <h2>Department of Computer Science and Engineering</h2>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#timetable">Timetable</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>About Us</h2>
+
+            <p>Welcome to <b>Lendi Institute</b>.</p>
+            <p>We provide <i>quality education</i>.</p>
+            <p><u>Computer Science and Engineering</u></p>
+            <p><mark>Learn and Grow</mark></p>
+
+            <img src="wrong.jpg" alt="College campus">
+
+            <p>
+                <a href="https://www.w3.org/" target="_blank">
+                    W3C website
+                </a>
+            </p>
+        </section>
+
+        <section id="courses">
+            <h2>Courses</h2>
+
+            <h3>Steps to join</h3>
+            <ol>
+                <li>Apply for admission</li>
+                <li>Attend counselling</li>
+                <li>Complete admission process</li>
+            </ol>
+
+            <h3>Database Lab</h3>
+            <ul>
+                <li>Database Lab
+                    <ul>
+                        <li>MySQL</li>
+                        <li>MongoDB</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <h3>Departments</h3>
+            <dl>
+                <dt>CSE</dt>
+                <dd>Computer Science and Engineering</dd>
+
+                <dt>ECE</dt>
+                <dd>Electronics and Communication Engineering</dd>
+
+                <dt>EEE</dt>
+                <dd>Electrical and Electronics Engineering</dd>
+            </dl>
+        </section>
+
+        <section id="timetable">
+            <h2>Timetable</h2>
+
+            <table border="1">
+                <caption>Weekly Class Timetable</caption>
+
+                <tr>
+                    <th>Day</th>
+                    <th>9-10 AM</th>
+                    <th>10-11 AM</th>
+                    <th>11-12 PM</th>
+                </tr>
+
+                <tr>
+                    <td>Monday</td>
+                    <td>Java</td>
+                    <td rowspan="2">Project Work</td>
+                    <td>DBMS</td>
+                </tr>
+
+                <tr>
+                    <td>Tuesday</td>
+                    <td>Python</td>
+                    <td>OS</td>
+                </tr>
+
+                <tr>
+                    <td>Wednesday</td>
+                    <td colspan="2">Seminar and Library</td>
+                    <td>CN</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Form</h2>
+
+            <form>
+                <label for="name">Name:</label><br>
+                <input type="text" id="name" name="name" required>
+                <br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label>Gender:</label><br>
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+                <br><br>
+
+                <label>Course:</label><br>
+                <input type="checkbox" name="course" value="CSE"> CSE
+                <input type="checkbox" name="course" value="ECE"> ECE
+                <br><br>
+
+                <label for="department">Department:</label><br>
+                <select id="department" name="department">
+                    <option value="">Select Department</option>
+                    <option value="CSE">CSE</option>
+                    <option value="ECE">ECE</option>
+                    <option value="EEE">EEE</option>
+                </select>
+                <br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4"></textarea>
+                <br><br>
+
+                <input type="submit" value="Send">
+                <input type="reset" value="Clear">
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Copyright © 2026 Lendi Institute</p>
+    </footer>
+
+</body>
+</html>
